@@ -71,7 +71,7 @@ lookAtCustom(eye, camera.position);
 
 | ❌ Неправильно               | ✅ Правильно               |
 |-----------------------------|---------------------------|
-| ![False](/img/eye-false.jpg) | ![True](/img/eye-true.jpg) |
+| ![False](img/eye-false.jpg) | ![True](img/eye-true.jpg) |
 
 > ⚠️ **Важно:** Обязательно переключайся на свою функцию в UI для проверки!
 
