@@ -4,6 +4,7 @@
   "workspaces": [
     "aquarium",
     "angry-birds",
+    "bird-in-cage",
     "car",
     "cards",
     "checkers",
