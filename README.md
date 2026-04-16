@@ -9,6 +9,7 @@
 | 🐠 [Aquarium](aquarium/) | Интерактивный 3D аквариум |
 | 🐦 [Angry Birds](angry-birds/) | Клон Angry Birds |
 | 🐦 [Bird in Cage](bird-in-cage/) | Птичка в золотой клетке |
+| 🌉 [Bridge Traffic](bridge-traffic/) | Мост с интенсивным движением |
 | 🏎️ [Car Racing](car/) | Гонки с дрифт-физикой |
 | 🃏 [Durak Cards](cards/) | Карточная игра Дурак |
 | ♟️ [Checkers](checkers/) | 3D шашки |
