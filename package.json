@@ -17,6 +17,7 @@
     "rifle-range",
     "rotation-eye",
     "solar-system",
-    "trains"
+    "trains",
+    "rotations-euler-gimbal-quaternions"
   ]
 }
