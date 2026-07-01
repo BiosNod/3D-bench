@@ -8,9 +8,9 @@
     "start": "electron ."
   },
   "devDependencies": {
-    "electron": "^41.0.2"
+    "electron": "latest"
   },
   "dependencies": {
-    "three": "^0.183.2"
+    "three": "latest"
   }
 }
