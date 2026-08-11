@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billboard Effect Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+
+    <div id="ui-panel">
+        <h2>🎯 Billboard Effect Test</h2>
+
+        <div class="explanation">
+            <strong>Billboard effect</strong> — техника, при которой объект автоматически
+            поворачивается к камере, сохраняя свой относительный поворот.
+            Биллборд всегда «смотрит» на камеру независимо от его позиции.
+        </div>
+
+        <div class="checkbox-row">
+            <input type="checkbox" id="billboard-enabled" checked>
+            <label for="billboard-enabled">Billboard effect включён</label>
+        </div>
+
+        <div class="control-row">
+            <label for="billboard-mode">Режим:</label>
+            <select id="billboard-mode">
+                <option value="Y" selected>Y — только yaw (горизонтальный)</option>
+            </select>
+        </div>
+
+        <div class="hint">
+            ЛКМ на биллборде — вращение биллборда.<br>
+            ПКМ на биллборде — перемещение биллборда.<br>
+            ЛКМ/ПКМ мимо биллборда — OrbitControls (камера).
+        </div>
+
+        <h3>Биллборд</h3>
+        <div class="info-block">
+            <span class="label">Pos:</span> <span class="value" id="obj-pos">—</span><br>
+            <span class="label">Rot:</span> <span class="value" id="obj-rot">—</span>
+        </div>
+        <div class="btn-row">
+            <button id="reset-billboard">Сброс биллборда</button>
+        </div>
+
+        <h3>Камера</h3>
+        <div class="info-block">
+            <span class="label">Pos:</span> <span class="value" id="cam-pos">—</span><br>
+            <span class="label">Rot:</span> <span class="value" id="cam-rot">—</span>
+        </div>
+        <div class="btn-row">
+            <button id="reset-cam">Сброс камеры</button>
+        </div>
+    </div>
+
+    <script>
+        require('./script.js')
+    </script>
+</body>
+</html>

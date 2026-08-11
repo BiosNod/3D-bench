@@ -1,0 +1,14 @@
+{
+	"name": "billboard",
+	"version": "1.0.0",
+	"description": "BillBoard effect",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"start": "electron ."
+	},
+	"dependencies": {
+		"electron": "latest",
+		"three": "latest"
+	}
+}

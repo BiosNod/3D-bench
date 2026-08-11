@@ -1,0 +1,140 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: #1a1a2e;
+	color: #e0e0e0;
+	overflow: hidden;
+}
+
+#canvas-container {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+#ui-panel {
+	position: fixed;
+	top: 10px;
+	left: 10px;
+	width: 340px;
+	background: rgba(20, 20, 40, 0.92);
+	border: 1px solid #444;
+	border-radius: 8px;
+	padding: 16px;
+	z-index: 100;
+	max-height: calc(100vh - 20px);
+	overflow-y: auto;
+	font-size: 13px;
+}
+
+#ui-panel h2 {
+	font-size: 16px;
+	margin-bottom: 10px;
+	color: #7ecfff;
+}
+
+#ui-panel h3 {
+	font-size: 13px;
+	margin: 12px 0 6px;
+	color: #aaa;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.info-block {
+	background: rgba(0,0,0,0.3);
+	border-radius: 4px;
+	padding: 8px;
+	margin: 6px 0;
+	font-family: 'Courier New', monospace;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+.info-block .label {
+	color: #888;
+}
+
+.info-block .value {
+	color: #7ecfff;
+}
+
+.control-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 6px 0;
+}
+
+.control-row label {
+	flex: 1;
+}
+
+select, button {
+	background: #2a2a4a;
+	color: #e0e0e0;
+	border: 1px solid #555;
+	border-radius: 4px;
+	padding: 4px 8px;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+select:hover, button:hover {
+	border-color: #7ecfff;
+}
+
+button {
+	background: #3a3a5a;
+}
+
+button:active {
+	background: #5a5a8a;
+}
+
+.checkbox-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 8px 0;
+}
+
+.checkbox-row input[type="checkbox"] {
+	width: 16px;
+	height: 16px;
+	accent-color: #7ecfff;
+}
+
+.explanation {
+	background: rgba(126, 207, 255, 0.08);
+	border-left: 3px solid #7ecfff;
+	padding: 8px 10px;
+	margin: 10px 0;
+	font-size: 12px;
+	line-height: 1.5;
+	color: #ccc;
+}
+
+.btn-row {
+	display: flex;
+	gap: 6px;
+	margin: 6px 0;
+}
+
+.btn-row button {
+	flex: 1;
+}
+
+.hint {
+	font-size: 11px;
+	color: #777;
+	margin-top: 4px;
+	font-style: italic;
+}
