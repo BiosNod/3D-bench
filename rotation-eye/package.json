@@ -5,7 +5,11 @@
   "description": "Electron app with Three.js eye visualization",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "test": "node tests/lookAt.cli.js",
+    "test:unit": "node --test tests/lookAt.test.js",
+    "test:stability": "node tests/verifyFuzzStability.js",
+    "test:uniqueness": "node tests/verifyUniqueness.js"
   },
   "devDependencies": {
     "electron": "latest"
