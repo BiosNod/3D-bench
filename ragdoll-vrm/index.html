@@ -25,15 +25,8 @@
 
 	</head>
 	<body style="background-color:#000; margin:0; padding:0; overflow:hidden;">
-		<script type="importmap">{ "imports": {
-			"three": "./libs/three/build/three.module.js",
-			"three/webgpu": "./libs/three/build/three.webgpu.js",
-			"three/tsl": "./libs/three/build/three.tsl.js",
-			"three/addons/": "./libs/three/examples/jsm/",
-			"@pixiv/three-vrm": "./libs/three-vrm/three-vrm.module.js",
-			"@pixiv/three-vrm-animation": "./libs/three-vrm-animation/three-vrm-animation.module.js"
-		}}</script>
-
-		<script type="module" src="boot.js"></script>
+		<script>
+			require('./boot.js');
+		</script>
 	</body>
 </html>

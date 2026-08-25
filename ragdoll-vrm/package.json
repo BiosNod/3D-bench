@@ -12,5 +12,10 @@
   "type": "module",
   "devDependencies": {
     "electron": "latest"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "latest",
+    "@pixiv/three-vrm-animation": "latest",
+    "three": "latest"
   }
 }
